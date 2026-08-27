@@ -1,0 +1,8 @@
+# Ignore caches, databases, and general temp files
+__pycache__/
+.vscode/
+attendance.db
+
+# Ignore other wheel files, EXCEPT the Python 3.9 dlib wheel
+*.whl
+!dlib-19.22.1-cp39-cp39-win_amd64.whl
